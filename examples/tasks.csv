@@ -1,0 +1,9 @@
+id,title,category,kind,due,zone,minutes,priority
+lab-prep,Prepare circuits lab,College,timed,2027-02-01T19:00:00+05:30,,90,1
+essay,Submit elective reflection,College,date,2027-02-03,Asia/Kolkata,150,2
+revision,Revise linear algebra,Study,timed,2027-02-04T20:00:00+05:30,,130,2
+review,Peer review project notes,Study,timed,2027-02-05T21:00:00+05:30,,80,3
+portal,Check scholarship portal,Admin,unknown,,,15,1
+poster,Submit club poster,Club,date,2027-02-01,Asia/Kolkata,40,2
+late-form,Upload registration form,Admin,timed,2027-01-31T22:00:00+05:30,,20,1
+future,Prepare workshop materials,Club,date,2027-02-20,Asia/Kolkata,300,3

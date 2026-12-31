@@ -1,0 +1,31 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Unit and CLI integration tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Reproduce checked-in synthetic plan
+        run: |
+          python3 tools/demo.py --out build/demo
+          diff -u docs/demo/plan.json build/demo/plan.json
+          diff -u docs/demo/plan.svg build/demo/plan.svg
+          diff -u docs/demo/plan.html build/demo/plan.html
+      - name: Report actual demo results
+        run: |
+          echo '## Synthetic study planner' >> "$GITHUB_STEP_SUMMARY"
+          python3 -c 'import json; totals=json.load(open("build/demo/plan.json"))["totals"]; print("| Metric | Value |\n|---|---:|"); [print(f"| {k} | {v} |") for k,v in totals.items()]' >> "$GITHUB_STEP_SUMMARY"

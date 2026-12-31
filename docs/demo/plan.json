@@ -1,0 +1,214 @@
+{
+  "as_of": "2027-02-01T17:30:00+05:30",
+  "timezone": "Asia/Kolkata",
+  "days": 7,
+  "slots": [
+    {
+      "day": "2027-02-01",
+      "available": 90,
+      "planned": 90
+    },
+    {
+      "day": "2027-02-02",
+      "available": 90,
+      "planned": 90
+    },
+    {
+      "day": "2027-02-03",
+      "available": 90,
+      "planned": 90
+    },
+    {
+      "day": "2027-02-04",
+      "available": 90,
+      "planned": 90
+    },
+    {
+      "day": "2027-02-05",
+      "available": 90,
+      "planned": 90
+    },
+    {
+      "day": "2027-02-06",
+      "available": 0,
+      "planned": 0
+    },
+    {
+      "day": "2027-02-07",
+      "available": 0,
+      "planned": 0
+    }
+  ],
+  "sessions": [
+    {
+      "day": "2027-02-01",
+      "start": "2027-02-01T18:00:00+05:30",
+      "end": "2027-02-01T19:00:00+05:30",
+      "task_id": "lab-prep",
+      "title": "Prepare circuits lab",
+      "minutes": 60
+    },
+    {
+      "day": "2027-02-01",
+      "start": "2027-02-01T19:00:00+05:30",
+      "end": "2027-02-01T19:30:00+05:30",
+      "task_id": "essay",
+      "title": "Submit elective reflection",
+      "minutes": 30
+    },
+    {
+      "day": "2027-02-02",
+      "start": "2027-02-02T18:00:00+05:30",
+      "end": "2027-02-02T19:30:00+05:30",
+      "task_id": "essay",
+      "title": "Submit elective reflection",
+      "minutes": 90
+    },
+    {
+      "day": "2027-02-03",
+      "start": "2027-02-03T18:00:00+05:30",
+      "end": "2027-02-03T19:30:00+05:30",
+      "task_id": "revision",
+      "title": "Revise linear algebra",
+      "minutes": 90
+    },
+    {
+      "day": "2027-02-04",
+      "start": "2027-02-04T18:00:00+05:30",
+      "end": "2027-02-04T18:40:00+05:30",
+      "task_id": "revision",
+      "title": "Revise linear algebra",
+      "minutes": 40
+    },
+    {
+      "day": "2027-02-04",
+      "start": "2027-02-04T18:40:00+05:30",
+      "end": "2027-02-04T19:30:00+05:30",
+      "task_id": "review",
+      "title": "Peer review project notes",
+      "minutes": 50
+    },
+    {
+      "day": "2027-02-05",
+      "start": "2027-02-05T18:00:00+05:30",
+      "end": "2027-02-05T18:30:00+05:30",
+      "task_id": "review",
+      "title": "Peer review project notes",
+      "minutes": 30
+    },
+    {
+      "day": "2027-02-05",
+      "start": "2027-02-05T18:30:00+05:30",
+      "end": "2027-02-05T19:30:00+05:30",
+      "task_id": "future",
+      "title": "Prepare workshop materials",
+      "minutes": 60
+    }
+  ],
+  "tasks": [
+    {
+      "id": "late-form",
+      "title": "Upload registration form",
+      "category": "Admin",
+      "kind": "timed",
+      "deadline": "2027-01-31 22:00 IST",
+      "priority": 1,
+      "estimate": 20,
+      "planned": 0,
+      "remaining": 20,
+      "classification": "overdue"
+    },
+    {
+      "id": "poster",
+      "title": "Submit club poster",
+      "category": "Club",
+      "kind": "date",
+      "deadline": "2027-02-01 (Asia/Kolkata); time unconfirmed",
+      "priority": 2,
+      "estimate": 40,
+      "planned": 0,
+      "remaining": 40,
+      "classification": "verify_today"
+    },
+    {
+      "id": "lab-prep",
+      "title": "Prepare circuits lab",
+      "category": "College",
+      "kind": "timed",
+      "deadline": "2027-02-01 19:00 IST",
+      "priority": 1,
+      "estimate": 90,
+      "planned": 60,
+      "remaining": 30,
+      "classification": "capacity_risk"
+    },
+    {
+      "id": "essay",
+      "title": "Submit elective reflection",
+      "category": "College",
+      "kind": "date",
+      "deadline": "2027-02-03 (Asia/Kolkata); time unconfirmed",
+      "priority": 2,
+      "estimate": 150,
+      "planned": 120,
+      "remaining": 30,
+      "classification": "capacity_risk"
+    },
+    {
+      "id": "revision",
+      "title": "Revise linear algebra",
+      "category": "Study",
+      "kind": "timed",
+      "deadline": "2027-02-04 20:00 IST",
+      "priority": 2,
+      "estimate": 130,
+      "planned": 130,
+      "remaining": 0,
+      "classification": "scheduled"
+    },
+    {
+      "id": "review",
+      "title": "Peer review project notes",
+      "category": "Study",
+      "kind": "timed",
+      "deadline": "2027-02-05 21:00 IST",
+      "priority": 3,
+      "estimate": 80,
+      "planned": 80,
+      "remaining": 0,
+      "classification": "scheduled"
+    },
+    {
+      "id": "future",
+      "title": "Prepare workshop materials",
+      "category": "Club",
+      "kind": "date",
+      "deadline": "2027-02-20 (Asia/Kolkata); time unconfirmed",
+      "priority": 3,
+      "estimate": 300,
+      "planned": 60,
+      "remaining": 240,
+      "classification": "beyond_horizon"
+    },
+    {
+      "id": "portal",
+      "title": "Check scholarship portal",
+      "category": "Admin",
+      "kind": "unknown",
+      "deadline": "Not announced",
+      "priority": 1,
+      "estimate": 15,
+      "planned": 0,
+      "remaining": 15,
+      "classification": "confirm_date"
+    }
+  ],
+  "warnings": [],
+  "totals": {
+    "planned_minutes": 450,
+    "available_minutes": 450,
+    "at_risk": 2,
+    "verify": 2,
+    "overdue": 1
+  }
+}
