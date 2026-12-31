@@ -1,10 +1,12 @@
 # DueMap — Deadline & Study Planner
 
+[![Tests](https://github.com/niketansorte2005-sketch/duemap-deadline-planner/actions/workflows/ci.yml/badge.svg)](https://github.com/niketansorte2005-sketch/duemap-deadline-planner/actions/workflows/ci.yml)
+
 A college student may have three assignments due this week, an exam with a known time, and an application whose deadline has not been announced. A normal to-do list treats every item similarly. DueMap keeps each kind of deadline separate and builds an offline daily work plan from the time the student actually has.
 
 ![Dashboard from eight generic example tasks, not personal data](docs/demo/plan.svg)
 
-The example uses five 90-minute evening windows, totaling 450 minutes. Two tasks cannot fit before their deadlines, two need date/cutoff confirmation and one is already overdue. These are diagnostic flags, not invented deadlines. [Demo JSON](docs/demo/plan.json) · [Open local dashboard source](docs/demo/plan.html) · [Test workflow](.github/workflows/ci.yml).
+The example uses five 90-minute evening windows, totaling 450 minutes. Two tasks cannot fit before their deadlines, two need date/cutoff confirmation and one is already overdue. These are diagnostic flags, not invented deadlines. [Demo JSON](docs/demo/plan.json) · [Open local dashboard source](docs/demo/plan.html) · [Passed CI run](https://github.com/niketansorte2005-sketch/duemap-deadline-planner/actions/runs/52932552836).
 
 ## What it does
 
